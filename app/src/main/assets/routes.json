@@ -1,0 +1,169 @@
+{
+  "karnataka_bus_routes": [
+    {
+      "route_number": "KSRTC 414",
+      "route_name": "Bengaluru to Chitradurga",
+      "stops": [
+        "Bengaluru",
+        "Nelamangala",
+        "Dobbaspet",
+        "Tumakuru",
+        "Sira",
+        "Hiriyur",
+        "Chitradurga"
+      ]
+    },
+    {
+      "route_number": "KSRTC 415",
+      "route_name": "Bengaluru to Davanagere",
+      "stops": [
+        "Bengaluru",
+        "Tumakuru",
+        "Sira",
+        "Hiriyur",
+        "Chitradurga",
+        "Harihar",
+        "Davanagere"
+      ]
+    },
+    {
+      "route_number": "Airavat Express",
+      "route_name": "Bengaluru to Mangaluru",
+      "stops": [
+        "Bengaluru",
+        "Nelamangala",
+        "Kunigal",
+        "Yediyur",
+        "Bellur Cross",
+        "Hassan",
+        "Sakleshpur",
+        "Gundya",
+        "Uppinangady",
+        "BC Road",
+        "Mangaluru"
+      ]
+    },
+    {
+      "route_number": "Rajahamsa",
+      "route_name": "Bengaluru to Mysuru",
+      "stops": [
+        "Bengaluru",
+        "Kengeri",
+        "Bidadi",
+        "Ramanagara",
+        "Channapatna",
+        "Maddur",
+        "Mandya",
+        "Srirangapatna",
+        "Mysuru"
+      ]
+    },
+    {
+      "route_number": "KSRTC CMG01",
+      "route_name": "Bengaluru to Chikkamagaluru",
+      "stops": [
+        "Bengaluru",
+        "Nelamangala",
+        "Kunigal",
+        "Yediyur",
+        "Hassan",
+        "Belur",
+        "Aldur",
+        "Chikkamagaluru"
+      ]
+    },
+    {
+      "route_number": "KSRTC MDK01",
+      "route_name": "Mysuru to Madikeri",
+      "stops": [
+        "Mysuru",
+        "Hunsur",
+        "Periyapatna",
+        "Kushalnagar",
+        "Suntikoppa",
+        "Madikeri"
+      ]
+    },
+    {
+      "route_number": "KSRTC HBL01",
+      "route_name": "Bengaluru to Hubballi",
+      "stops": [
+        "Bengaluru",
+        "Nelamangala",
+        "Tumakuru",
+        "Sira",
+        "Hiriyur",
+        "Chitradurga",
+        "Harihar",
+        "Ranebennur",
+        "Haveri",
+        "Hubballi"
+      ]
+    },
+    {
+      "route_number": "NWKRTC 101",
+      "route_name": "Hubballi to Belagavi",
+      "stops": [
+        "Hubballi",
+        "Dharwad",
+        "Kittur",
+        "Belagavi"
+      ]
+    },
+    {
+      "route_number": "KKRTC 202",
+      "route_name": "Kalaburagi to Ballari",
+      "stops": [
+        "Kalaburagi",
+        "Yadgir",
+        "Raichur",
+        "Sindhanur",
+        "Hosapete",
+        "Ballari"
+      ]
+    },
+    {
+      "route_number": "Coastal 303",
+      "route_name": "Mangaluru to Udupi",
+      "stops": [
+        "Mangaluru",
+        "Surathkal",
+        "Mulki",
+        "Padubidri",
+        "Udupi"
+      ]
+    },
+    {
+      "route_number": "Coastal 304",
+      "route_name": "Udupi to Kundapura",
+      "stops": [
+        "Udupi",
+        "Brahmavara",
+        "Byndoor",
+        "Kundapura"
+      ]
+    },
+    {
+      "route_number": "BMTC 335E",
+      "route_name": "Majestic to Electronic City",
+      "stops": [
+        "Majestic",
+        "Richmond Circle",
+        "Madiwala",
+        "Silk Board",
+        "Electronic City"
+      ]
+    },
+    {
+      "route_number": "BMTC 500D",
+      "route_name": "Hebbal to Silk Board",
+      "stops": [
+        "Hebbal",
+        "Mekhri Circle",
+        "MG Road",
+        "Koramangala",
+        "Silk Board"
+      ]
+    }
+  ]
+}

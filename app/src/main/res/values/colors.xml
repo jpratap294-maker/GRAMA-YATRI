@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SRD Section 9.1 — Mandatory Brand Colours -->
+    <color name="primary_green">#1B5E20</color>
+    <color name="accent_green">#2E7D32</color>
+    <color name="warning_orange">#E65100</color>
+    <color name="success_light_green">#E8F5E9</color>
+    <color name="background_grey">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+</resources>

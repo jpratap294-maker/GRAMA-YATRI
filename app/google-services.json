@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "104313674636",
+    "firebase_url": "https://grama-yatri-3e70a-default-rtdb.firebaseio.com",
+    "project_id": "grama-yatri-3e70a",
+    "storage_bucket": "grama-yatri-3e70a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104313674636:android:8fef1d17e679489ad154a9",
+        "android_client_info": {
+          "package_name": "com.gramayatri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvQY_VacBGtOsvS0w79_MCVEeKAmYzaHA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
