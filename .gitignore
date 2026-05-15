@@ -1,3 +1,6 @@
+# Android
+/build
+/app/build
 *.iml
 .gradle
 /local.properties
@@ -8,11 +11,21 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
-/build
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+
+# Node
+node_modules/
+functions/node_modules/
+.npm
+npm-debug.log*
+
+# Debug/Temp
+logcat.txt
+query
+scratch/
 
 # Prevent IDE from overriding JDK with broken toolchain
 gradle/gradle-daemon-jvm.properties
